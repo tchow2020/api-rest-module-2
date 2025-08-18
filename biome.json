@@ -1,0 +1,30 @@
+{
+    "$schema": "https://biomejs.dev/schemas/1.6.4/schema.json",
+    "organizeImports": {
+        "enabled": true
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "recommended": true,
+            "suspicious": {
+                "noExplicitAny": "off"
+            }
+        },
+        "ignore": [
+            "node_modules",
+            "dist"
+        ]
+    },
+    "javascript": {
+        "formatter": {
+            "indentSize": 2,
+            "enabled": true,
+            "lineWidth": 80,
+            "indentStyle": "tab",
+            "lineEnding": "crlf",
+            "semicolons": "asNeeded",
+            "quoteStyle": "single"
+        }
+    }
+}

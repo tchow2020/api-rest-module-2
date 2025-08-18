@@ -1,0 +1,21 @@
+Comando para baixar o ts:
+
+pnpm i -D typescript
+
+Comando para criar o arquivo tsconfig:
+
+npx tsc --init
+
+instalar os types do TS no node:
+
+pnpm install -D @types/node
+
+Comandos para executar nas migrations usando knex:
+
+pnpm run knex -- migrate:make nome da migration
+
+pnpm run knex -- migrate:rollback
+
+pnpm run knex -- migrate:latest
+
+pnpm run knex -- migrate:run
