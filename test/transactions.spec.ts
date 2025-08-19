@@ -81,7 +81,7 @@ describe('Transactions routes', () => {
             .set('Cookie', cookies)
             .expect(200)
 
-        console.log(`Valor do getTransactionResponse: ${getTransactionResponse.body}`)
+        console.log(`Valor do getTransactionResponse: ${getTransactionResponse}`)
 
         expect(getTransactionResponse.body.transaction).toEqual(
             expect.objectContaining({
