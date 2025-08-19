@@ -1,4 +1,6 @@
-Comando para baixar o ts: 20.19.4
+Versão do node usado na api: 20.19.4
+
+Comando para baixar o ts
 
 pnpm i -D typescript
 
@@ -23,3 +25,8 @@ pnpm run knex -- migrate:run
 Após a aplicação feita e em estado de deploy, use esse comando para ver se a conversão está rodando o servidor:
 
 node build/server.js
+
+Opções de sites para Deploy com boa opção gratuíta:
+
+Render.com, Fly.io, Railway.app
+
