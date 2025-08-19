@@ -1,32 +1,12 @@
-Versão do node usado na api: 20.19.4
+# RF
 
-Comando para baixar o ts
+[X] O usuário deve poder criar uma nova transação;
+[X] O usuário deve poder obter um resumo da sua conta;
+[X] O usuário deve poder listar todas as transações que já ocorreram;
+[X] O usuário deve poder visualizar uma transação única;
 
-pnpm i -D typescript
+# RN
 
-Comando para criar o arquivo tsconfig:
-
-npx tsc --init
-
-instalar os types do TS no node:
-
-pnpm install -D @types/node
-
-Comandos para executar nas migrations usando knex:
-
-pnpm run knex -- migrate:make nome da migration
-
-pnpm run knex -- migrate:rollback
-
-pnpm run knex -- migrate:latest
-
-pnpm run knex -- migrate:run
-
-Após a aplicação feita e em estado de deploy, use esse comando para ver se a conversão está rodando o servidor:
-
-node build/server.js
-
-Opções de sites para Deploy com boa opção gratuíta:
-
-Render.com, Fly.io, Railway.app
-
+[X] A transação pode ser do tipo crédito que somará ao valor total ou débito que subtrairá;
+[X] Deve ser possível identificarmos o usuário entre as requisições;
+[X] O usuário só pode visualizar transações o qual ele criou;
