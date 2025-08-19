@@ -19,3 +19,7 @@ pnpm run knex -- migrate:rollback
 pnpm run knex -- migrate:latest
 
 pnpm run knex -- migrate:run
+
+Após a aplicação feita e em estado de deploy, use esse comando para ver se a conversão está rodando o servidor:
+
+node build/server.js

@@ -1,6 +1,14 @@
+# Dependencies
+node_modules
+
+# Database
 db/app.db
 db/test.db
-node_modules
+
+# Enviromenment
 .env
 .env.test
 pnpm lock.yaml
+
+# Build
+build
