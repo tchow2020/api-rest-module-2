@@ -1,4 +1,4 @@
-Comando para baixar o ts:
+Comando para baixar o ts: 20.19.4
 
 pnpm i -D typescript
 
