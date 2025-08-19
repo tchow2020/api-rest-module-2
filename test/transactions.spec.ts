@@ -1,4 +1,4 @@
-import { it, beforeAll, afterAll, describe, expect, beforeEach, afterEach } from 'vitest'
+import { it, beforeAll, afterAll, describe, expect, beforeEach } from 'vitest'
 import { execSync } from 'node:child_process' //Executa comandos no terminal por dentro da própria aplicação node
 import request from 'supertest'
 import { app } from '../src/app'
