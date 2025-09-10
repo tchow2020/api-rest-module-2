@@ -87,7 +87,7 @@ describe('Transactions routes', () => {
         )
     })
 
-        it('shoud be able to get the summary', async () => {
+    it('shoud be able to get the summary', async () => {
         const createTransactionResponse = await request(app.server)
             .post('/transactions')
             .send({
